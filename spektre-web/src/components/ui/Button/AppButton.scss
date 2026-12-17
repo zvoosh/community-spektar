@@ -1,0 +1,41 @@
+.btn {
+  padding: 3px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.normal {
+  border: 1px solid gray;
+  background-color: rgba(58, 55, 55, 0.2);
+  backdrop-filter: blur(1px);
+}
+
+.primary {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.primary:active {
+  border: none;
+  box-shadow: 0px 4px 10px 0px rgba(37, 99, 235, 0.45);
+}
+
+.accent {
+  background-color: rgb(220, 144, 3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.accent:active {
+  border: none;
+  box-shadow: 0px 4px 10px 0px rgba(220, 144, 3, 0.45);
+}
